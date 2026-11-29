@@ -1,0 +1,18 @@
+========================================================
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT            
+========================================================
+Waktu Cetak    : 29-11-2026 16:35:25
+Status Urgensi : KRITIS (CODE RED - SOS)
+Pasien Kritis  : leni
+--------------------------------------------------------
+ID Pasokan     : BLD-104
+Detail Pasokan : Kantung Darah [Gol: O-]
+Suhu Tercatat  : 2.5 °C (TERVERIFIKASI AMAN 1.0-8.0 °C)
+Unit Pengirim  : UTD PMI Pusat Jakarta
+Kontak Unit    : 0811-5504-104 (IGD Link)
+RS Tujuan      : IGD RSUD Kota
+Armada Kirim   : Ambulans Prioritas Sirine Aktif (Est. 8 Menit)
+Status Kirim   : SEDANG DALAM PENGIRIMAN
+========================================================
+         DOKUMEN SAH OTORITAS MEDIS TERPUSAT            
+========================================================

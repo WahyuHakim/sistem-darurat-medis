@@ -1,0 +1,24 @@
+========================================================
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT            
+========================================================
+Waktu Cetak    : 29-11-2026 16:20:07
+Status Urgensi : KRITIS (CODE RED - SOS)
+Pasien Kritis  : leni
+--------------------------------------------------------
+ID Pasokan     : BLD-108
+Detail Pasokan : Kantung Darah [Gol: AB+]
+Suhu Tercatat  : 4.0 °C (TERVERIFIKASI AMAN 1.0-8.0 °C)
+Unit Pengirim  : BDRS RSUD Tarakan
+Kontak Unit    : 0811-1008-108 (BDRS)
+RS Tujuan      : IGD RSUD Kota
+Armada Kirim   : Ambulans Prioritas Sirine Aktif (Est. 8 Menit)
+Status Kirim   : SEDANG DALAM PENGIRIMAN
+========================================================
+         DOKUMEN SAH OTORITAS MEDIS TERPUSAT            
+========================================================
+
+[KONFIRMASI PENERIMAAN IGD]
+Waktu Terima   : 29-11-2026 16:20:24
+Status Terkini : DITERIMA IGD
+RS Penerima    : IGD RSUD Kota
+========================================================

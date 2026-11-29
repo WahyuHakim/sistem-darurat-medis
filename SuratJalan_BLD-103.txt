@@ -1,0 +1,17 @@
+========================================================
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT            
+========================================================
+Waktu Cetak    : 29-11-2026 16:13:30
+Status Urgensi : REGULER
+--------------------------------------------------------
+ID Pasokan     : BLD-103
+Detail Pasokan : Kantung Darah [Gol: AB-]
+Suhu Tercatat  : 3.8 °C (TERVERIFIKASI AMAN 1.0-8.0 °C)
+Unit Pengirim  : BDRS RSUD Harapan Kita
+Kontak Unit    : 0813-4403-103 (BDRS)
+RS Tujuan      : IGD RSUD Uji Klinis
+Armada Kirim   : Kurir Medis Box Pendingin (Est. 25 Menit)
+Status Kirim   : SEDANG DALAM PENGIRIMAN
+========================================================
+         DOKUMEN SAH OTORITAS MEDIS TERPUSAT            
+========================================================

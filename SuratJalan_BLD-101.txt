@@ -1,0 +1,23 @@
+========================================================
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT            
+========================================================
+Waktu Cetak    : 29-11-2026 16:16:49
+Status Urgensi : REGULER
+--------------------------------------------------------
+ID Pasokan     : BLD-101
+Detail Pasokan : Kantung Darah [Gol: A+]
+Suhu Tercatat  : 4.2 °C (TERVERIFIKASI AMAN 1.0-8.0 °C)
+Unit Pengirim  : UTD PMI Kota Pusat
+Kontak Unit    : 0811-2201-101 (Kurir 24J)
+RS Tujuan      : IGD RSUD Kota
+Armada Kirim   : Kurir Medis Box Pendingin (Est. 25 Menit)
+Status Kirim   : SEDANG DALAM PENGIRIMAN
+========================================================
+         DOKUMEN SAH OTORITAS MEDIS TERPUSAT            
+========================================================
+
+[KONFIRMASI PENERIMAAN IGD]
+Waktu Terima   : 29-11-2026 16:17:21
+Status Terkini : DITERIMA IGD
+RS Penerima    : IGD RSUD Kota
+========================================================

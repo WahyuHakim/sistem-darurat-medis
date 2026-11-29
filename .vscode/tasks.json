@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Clean & Build SistemDaruratMedis",
+            "type": "shell",
+            "command": "if (Test-Path bin) { Remove-Item -Recurse -Force bin }; New-Item -ItemType Directory -Path bin | Out-Null; & 'C:\\Program Files\\Apache NetBeans\\jdk\\bin\\javac.exe' --release 17 -encoding UTF-8 -d bin src\\App.java src\\meddrop\\core\\*.java src\\meddrop\\util\\*.java src\\meddrop\\ui\\*.java",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "powershell.exe",
+                    "args": ["-NoProfile", "-Command"]
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$javac"]
+        },
+        {
+            "label": "Run SistemDaruratMedis",
+            "type": "shell",
+            "command": "& 'C:\\Program Files\\Apache NetBeans\\jdk\\bin\\java.exe' -Dfile.encoding=UTF-8 -cp bin meddrop.ui.CommandCenter",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "powershell.exe",
+                    "args": ["-NoProfile", "-Command"]
+                }
+            },
+            "dependsOn": "Clean & Build SistemDaruratMedis",
+            "problemMatcher": []
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "java.project.encoding": "UTF-8",
+    "java.debug.settings.onBuildFailureProceed": false,
+    "terminal.integrated.env.windows": {
+        "JAVA_HOME": "C:\\Program Files\\Apache NetBeans\\jdk",
+        "PATH": "C:\\Program Files\\Apache NetBeans\\jdk\\bin;${env:PATH}"
+    }
+}
