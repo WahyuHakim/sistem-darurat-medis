@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Logo MedDrop">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#63C6E8"/><stop offset="1" stop-color="#11739E"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="14" fill="url(#b)" stroke="#0E5F83" stroke-width="1.2"/>
+  <rect x="4.5" y="4.5" width="39" height="39" rx="11.5" fill="none" stroke="#fff" stroke-opacity=".6"/>
+  <path d="M24 9.5c4.6 5.4 8.5 9.6 8.5 14.4a8.5 8.5 0 0 1-17 0c0-4.800 3.900-9 8.500-14.400z" fill="#fff" fill-opacity=".95"/>
+  <path d="M24 17.500v12M18 23.500h12" stroke="#C82338" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="5" y="4.500" width="38" height="18" rx="9" fill="url(#g)"/>
+</svg>

@@ -1,17 +1,29 @@
 ========================================================
-        SURAT JALAN DISTRIBUSI MEDIS DARURAT            
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT
 ========================================================
-Waktu Cetak    : 29-11-2026 16:13:30
+Waktu Cetak    : 01-12-2026 03:42:14
 Status Urgensi : REGULER
+No. e-Blangko  : EBL-002
+Ruangan Asal   : ICU
+No. RM Pasien  : RM-99011
+Inisial Pasien : Ny. S.A.
+Dokter Peminta : dr. Hakim
+Diagnosis      : Anemia Berat
+Status Sampel  : Sampel Siap (Crossmatch)
+Waktu Pengajuan: 01-12-2026 03:42:14
+Waktu Disetujui: 01-12-2026 03:42:14
 --------------------------------------------------------
 ID Pasokan     : BLD-103
-Detail Pasokan : Kantung Darah [Gol: AB-]
-Suhu Tercatat  : 3.8 °C (TERVERIFIKASI AMAN 1.0-8.0 °C)
+Detail Pasokan : Kantung Darah [Gol: AB-] 250 mL Packed Red Cell
+Suhu Awal Unit : 3.8 C (TERVERIFIKASI AMAN 1.0-8.0 C)
 Unit Pengirim  : BDRS RSUD Harapan Kita
-Kontak Unit    : 0813-4403-103 (BDRS)
-RS Tujuan      : IGD RSUD Uji Klinis
+Kontak Pengirim: 0813-4403-103
+RS Tujuan      : IGD RS PNL Medika
 Armada Kirim   : Kurir Medis Box Pendingin (Est. 25 Menit)
-Status Kirim   : SEDANG DALAM PENGIRIMAN
+Waktu Kirim    : 01-12-2026 03:42:14
+Status Kirim   : DITERIMA RS
+Waktu Diterima : 01-12-2026 03:42:14
+Suhu Saat Tiba : 4.2 C (TERVERIFIKASI AMAN 1.0-8.0 C)
 ========================================================
-         DOKUMEN SAH OTORITAS MEDIS TERPUSAT            
+      DOKUMEN SAH OTORITAS MEDIS TERPUSAT
 ========================================================

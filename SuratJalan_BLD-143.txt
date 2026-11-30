@@ -1,0 +1,19 @@
+========================================================
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT
+========================================================
+Waktu Cetak    : 01-12-2026 00:23:07
+Status Urgensi : KRITIS (CODE RED - SOS)
+Pasien Kritis  : Ny. SOS Pilih O-
+--------------------------------------------------------
+ID Pasokan     : BLD-143
+Detail Pasokan : Kantung Darah [Gol: O-] 250 mL Packed Red Cell
+Suhu Tercatat  : 3.7 C (TERVERIFIKASI AMAN 1.0-8.0 C)
+Unit Pengirim  : BDRS RSUP Dr. Kariadi
+Kontak Pengirim: 0813-2023-203 (Farmasi)
+RS Tujuan      : IGD RSUD Uji
+Armada Kirim   : Ambulans Prioritas Sirine Aktif (Est. 8 Menit)
+Waktu Kirim    : 01-12-2026 00:23:07
+Status Kirim   : SEDANG DALAM PENGIRIMAN
+========================================================
+      DOKUMEN SAH OTORITAS MEDIS TERPUSAT
+========================================================

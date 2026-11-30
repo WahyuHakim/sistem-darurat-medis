@@ -1,0 +1,27 @@
+========================================================
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT
+========================================================
+Waktu Cetak    : 01-12-2026 03:27:39
+Status Urgensi : REGULER
+No. e-Blangko  : EBL-001
+Ruangan Asal   : Ruang Operasi (OK)
+No. RM Pasien  : RM-2026-084
+Inisial Pasien : Tn. R (34 th)
+Dokter Peminta : dr. Hakim Pratama
+Diagnosis      : Persiapan Operasi Bedah / Persalinan Sesar
+Status Sampel  : Sampel Siap (Crossmatch)
+Waktu Pengajuan: 01-12-2026 03:24:22
+Waktu Disetujui: 01-12-2026 03:27:39
+--------------------------------------------------------
+ID Pasokan     : SRM-207
+Detail Pasokan : Serum Anti-Bisa [Neurotoksin] Anti-Bisa Kobra (Naja sputatrix), 12 vial
+Suhu Awal Unit : 2.9 C (TERVERIFIKASI AMAN 1.0-8.0 C)
+Unit Pengirim  : BDRS RSUD Dr. Sardjito
+Kontak Pengirim: 0813-8807-107 (BDRS)
+RS Tujuan      : IGD RS PNL Medika
+Armada Kirim   : Ambulans Standar Instansi Farmasi (Est. 15 Menit)
+Waktu Kirim    : 01-12-2026 03:27:39
+Status Kirim   : SEDANG DALAM PENGIRIMAN
+========================================================
+      DOKUMEN SAH OTORITAS MEDIS TERPUSAT
+========================================================

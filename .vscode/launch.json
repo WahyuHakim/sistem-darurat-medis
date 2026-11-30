@@ -1,21 +1,32 @@
 {
-    "version": "0.2.0",
-    "configurations": [
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run MedDrop Server (App)",
+      "request": "launch",
+      "mainClass": "App",
+      "cwd": "${workspaceFolder}",
+      "vmArgs": "-Dfile.encoding=UTF-8"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/SEMESTER 3/Praktikum Pemrograman Berorientasi Objek/SistemDaruratMedis/web",
+      "program": "c:/SEMESTER 3/Praktikum Pemrograman Berorientasi Objek/SistemDaruratMedis/web/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
         {
-            "type": "java",
-            "name": "Run MedDrop (App)",
-            "request": "launch",
-            "mainClass": "App",
-            "cwd": "${workspaceFolder}",
-            "vmArgs": "-Dfile.encoding=UTF-8"
-        },
-        {
-            "type": "java",
-            "name": "Run MedDrop (CommandCenter)",
-            "request": "launch",
-            "mainClass": "meddrop.ui.CommandCenter",
-            "cwd": "${workspaceFolder}",
-            "vmArgs": "-Dfile.encoding=UTF-8"
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
         }
-    ]
+      ]
+    }
+  ]
 }

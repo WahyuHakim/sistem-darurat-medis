@@ -1,0 +1,29 @@
+========================================================
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT
+========================================================
+Waktu Cetak    : 01-12-2026 04:20:58
+Status Urgensi : KRITIS (CODE RED - SOS)
+No. e-Blangko  : EBL-003
+Ruangan Asal   : IGD
+No. RM Pasien  : RM-2026-084
+Inisial Pasien : Tn. R
+Dokter Peminta : dr. Hakim Pratama
+Diagnosis      : Trauma Kecelakaan
+Status Sampel  : Darurat Tanpa Sampel (O-)
+Waktu Pengajuan: 01-12-2026 04:20:57
+Waktu Disetujui: 01-12-2026 04:20:58
+--------------------------------------------------------
+ID Pasokan     : BLD-140
+Detail Pasokan : Kantung Darah [Gol: O-] 350 mL Whole Blood
+Suhu Awal Unit : 2.8 C (TERVERIFIKASI AMAN 1.0-8.0 C)
+Unit Pengirim  : UTD PMI Kota Pusat
+Kontak Pengirim: 0811-2201-101 (Kurir 24 Jam)
+RS Tujuan      : IGD RS PNL Medika
+Armada Kirim   : Ambulans Prioritas Sirine Aktif (Est. 8 Menit)
+Waktu Kirim    : 01-12-2026 04:20:58
+Status Kirim   : DITERIMA RS
+Waktu Diterima : 01-12-2026 04:20:58
+Suhu Saat Tiba : 3.8 C (TERVERIFIKASI AMAN 1.0-8.0 C)
+========================================================
+      DOKUMEN SAH OTORITAS MEDIS TERPUSAT
+========================================================

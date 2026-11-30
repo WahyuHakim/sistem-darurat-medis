@@ -1,23 +1,19 @@
 ========================================================
-        SURAT JALAN DISTRIBUSI MEDIS DARURAT            
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT
 ========================================================
-Waktu Cetak    : 29-11-2026 16:19:21
+Waktu Cetak    : 01-12-2026 00:50:55
 Status Urgensi : REGULER
 --------------------------------------------------------
 ID Pasokan     : BLD-106
-Detail Pasokan : Kantung Darah [Gol: A-]
-Suhu Tercatat  : 3.1 °C (TERVERIFIKASI AMAN 1.0-8.0 °C)
+Detail Pasokan : Kantung Darah [Gol: A-] 250 mL Packed Red Cell
+Suhu Tercatat  : 3.1 C (TERVERIFIKASI AMAN 1.0-8.0 C)
 Unit Pengirim  : UTD PMI Kota Bandung
-Kontak Unit    : 0815-7706-106 (Kurir 24J)
-RS Tujuan      : IGD RSUD Kota
+Kontak Pengirim: 0815-7706-106 (Kurir 24 Jam)
+RS Tujuan      : IGD RS PNL Medika
 Armada Kirim   : Kurir Medis Box Pendingin (Est. 25 Menit)
-Status Kirim   : SEDANG DALAM PENGIRIMAN
+Waktu Kirim    : 01-12-2026 00:50:37
+Status Kirim   : DITERIMA IGD
+Waktu Diterima : 01-12-2026 00:50:55
 ========================================================
-         DOKUMEN SAH OTORITAS MEDIS TERPUSAT            
-========================================================
-
-[KONFIRMASI PENERIMAAN IGD]
-Waktu Terima   : 29-11-2026 16:19:59
-Status Terkini : DITERIMA IGD
-RS Penerima    : IGD RSUD Kota
+      DOKUMEN SAH OTORITAS MEDIS TERPUSAT
 ========================================================

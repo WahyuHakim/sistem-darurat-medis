@@ -1,0 +1,18 @@
+========================================================
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT
+========================================================
+Waktu Cetak    : 01-12-2026 01:20:19
+Status Urgensi : REGULER
+--------------------------------------------------------
+ID Pasokan     : BLD-129
+Detail Pasokan : Kantung Darah [Gol: AB+] 250 mL Trombosit
+Suhu Tercatat  : 3.3 C (TERVERIFIKASI AMAN 1.0-8.0 C)
+Unit Pengirim  : BDRS RSUD Dr. Soetomo
+Kontak Pengirim: 0812-6605-105 (BDRS)
+RS Tujuan      : IGD RSUD Kota
+Armada Kirim   : Kurir Medis Box Pendingin (Est. 25 Menit)
+Waktu Kirim    : 01-12-2026 01:20:12
+Status Kirim   : SEDANG DALAM PENGIRIMAN
+========================================================
+      DOKUMEN SAH OTORITAS MEDIS TERPUSAT
+========================================================

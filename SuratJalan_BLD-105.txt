@@ -1,0 +1,23 @@
+========================================================
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT            
+========================================================
+Waktu Cetak    : 30-11-2026 09:15:17
+Status Urgensi : REGULER
+--------------------------------------------------------
+ID Pasokan     : BLD-105
+Detail Pasokan : Kantung Darah [Gol: B+]
+Suhu Tercatat  : 4.6 °C (TERVERIFIKASI AMAN 1.0-8.0 °C)
+Unit Pengirim  : BDRS RSUD Dr. Soetomo
+Kontak Unit    : 0812-6605-105 (BDRS)
+RS Tujuan      : IGD RSUD Kota
+Armada Kirim   : Kurir Medis Box Pendingin (Est. 25 Menit)
+Status Kirim   : SEDANG DALAM PENGIRIMAN
+========================================================
+         DOKUMEN SAH OTORITAS MEDIS TERPUSAT            
+========================================================
+
+[KONFIRMASI PENERIMAAN IGD]
+Waktu Terima   : 30-11-2026 09:17:38
+Status Terkini : DITERIMA IGD
+RS Penerima    : IGD RSUD Kota
+========================================================

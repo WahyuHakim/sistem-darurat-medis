@@ -1,18 +1,29 @@
 ========================================================
-        SURAT JALAN DISTRIBUSI MEDIS DARURAT            
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT
 ========================================================
-Waktu Cetak    : 29-11-2026 16:35:25
+Waktu Cetak    : 01-12-2026 03:23:54
 Status Urgensi : KRITIS (CODE RED - SOS)
-Pasien Kritis  : leni
+No. e-Blangko  : EBL-002
+Ruangan Asal   : IGD
+No. RM Pasien  : RM-2026-084
+Inisial Pasien : Tn. R
+Dokter Peminta : dr. Hakim Pratama
+Diagnosis      : Trauma Kecelakaan
+Status Sampel  : Darurat Tanpa Sampel (O-)
+Waktu Pengajuan: 01-12-2026 03:23:46
+Waktu Disetujui: 01-12-2026 03:23:50
 --------------------------------------------------------
 ID Pasokan     : BLD-104
-Detail Pasokan : Kantung Darah [Gol: O-]
-Suhu Tercatat  : 2.5 °C (TERVERIFIKASI AMAN 1.0-8.0 °C)
+Detail Pasokan : Kantung Darah [Gol: O-] 350 mL Whole Blood
+Suhu Awal Unit : 2.5 C (TERVERIFIKASI AMAN 1.0-8.0 C)
 Unit Pengirim  : UTD PMI Pusat Jakarta
-Kontak Unit    : 0811-5504-104 (IGD Link)
-RS Tujuan      : IGD RSUD Kota
+Kontak Pengirim: 0811-5504-104 (IGD Link)
+RS Tujuan      : IGD RS PNL Medika
 Armada Kirim   : Ambulans Prioritas Sirine Aktif (Est. 8 Menit)
-Status Kirim   : SEDANG DALAM PENGIRIMAN
+Waktu Kirim    : 01-12-2026 03:23:50
+Status Kirim   : RANTAI DINGIN PUTUS DI JALAN
+Waktu Diterima : 01-12-2026 03:23:54
+Suhu Saat Tiba : 10.5 C (RANTAI DINGIN PUTUS - TIDAK LAYAK TRANSFUSI)
 ========================================================
-         DOKUMEN SAH OTORITAS MEDIS TERPUSAT            
+      DOKUMEN SAH OTORITAS MEDIS TERPUSAT
 ========================================================

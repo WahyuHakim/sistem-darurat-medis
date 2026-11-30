@@ -1,23 +1,29 @@
 ========================================================
-        SURAT JALAN DISTRIBUSI MEDIS DARURAT            
+        SURAT JALAN DISTRIBUSI MEDIS DARURAT
 ========================================================
-Waktu Cetak    : 29-11-2026 16:16:49
+Waktu Cetak    : 01-12-2026 04:27:18
 Status Urgensi : REGULER
+No. e-Blangko  : EBL-001
+Ruangan Asal   : Ruang Operasi (OK)
+No. RM Pasien  : RM-2026-112
+Inisial Pasien : Ny. S
+Dokter Peminta : dr. Cici
+Diagnosis      : Operasi Bedah
+Status Sampel  : Sampel Siap (Crossmatch)
+Waktu Pengajuan: 01-12-2026 03:59:23
+Waktu Disetujui: 01-12-2026 04:00:01
 --------------------------------------------------------
 ID Pasokan     : BLD-101
-Detail Pasokan : Kantung Darah [Gol: A+]
-Suhu Tercatat  : 4.2 °C (TERVERIFIKASI AMAN 1.0-8.0 °C)
+Detail Pasokan : Kantung Darah [Gol: A+] 350 mL Whole Blood
+Suhu Awal Unit : 4.2 C (TERVERIFIKASI AMAN 1.0-8.0 C)
 Unit Pengirim  : UTD PMI Kota Pusat
-Kontak Unit    : 0811-2201-101 (Kurir 24J)
-RS Tujuan      : IGD RSUD Kota
+Kontak Pengirim: 0811-2201-101 (Kurir 24 Jam)
+RS Tujuan      : IGD RS Medika0811-1111-111
 Armada Kirim   : Kurir Medis Box Pendingin (Est. 25 Menit)
-Status Kirim   : SEDANG DALAM PENGIRIMAN
+Waktu Kirim    : 01-12-2026 04:00:01
+Status Kirim   : DITERIMA RS
+Waktu Diterima : 01-12-2026 04:00:12
+Suhu Saat Tiba : 3.8 C (TERVERIFIKASI AMAN 1.0-8.0 C)
 ========================================================
-         DOKUMEN SAH OTORITAS MEDIS TERPUSAT            
-========================================================
-
-[KONFIRMASI PENERIMAAN IGD]
-Waktu Terima   : 29-11-2026 16:17:21
-Status Terkini : DITERIMA IGD
-RS Penerima    : IGD RSUD Kota
+      DOKUMEN SAH OTORITAS MEDIS TERPUSAT
 ========================================================
